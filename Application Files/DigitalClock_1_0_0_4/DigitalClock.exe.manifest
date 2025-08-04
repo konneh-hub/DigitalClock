@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="DigitalClock.exe" version="1.0.0.4" publicKeyToken="ba1cb772972302c5" language="neutral" processorArchitecture="msil" type="win32" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="DigitalClock" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+    <commandLine file="DigitalClock.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!--
+          UAC Manifest Options
+          If you want to change the Windows User Account Control level replace the
+          requestedExecutionLevel node with one of the following.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+         If you want to utilize File and Registry Virtualization for backward
+         compatibility then delete the requestedExecutionLevel node.
+    -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="DigitalClock.exe" size="12768">
+      <assemblyIdentity name="DigitalClock" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>AWBgt1dNAadNLE4ttrnBtxtX8AbBiAyChjTldEONLJ4=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="DigitalClock.exe.config" size="189">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>R+Wg8QGvQVHX8T0ta/qbhH1bXkqY0fRnS3wBV3J0bN8=</dsig:DigestValue>
+    </hash>
+  </file>
+<publisherIdentity name="CN=DESKTOP-OVG58U9\momoh" issuerKeyHash="490da34705ca12890905510a194b4e5bfb222b4b" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>6gY6P/DfFd46sT2j5BmAV71Map4ETqImItYJgGfu0OY=</DigestValue></Reference></SignedInfo><SignatureValue>zt68UA5RxgVaDhl3GG+tmII1tv5EvTY92dB3qEdj9kniSvnibMP832kLw2sXn2RRSp92xZ1mEKcuDOV80dcSwj4Mafqaoj7YL6zyWEwQAL/GEJyNRvP1wjgb2Gc1Dx3mYHNMoG+QyFUvC0mvyNmf4o/IJ/r28LeUhpqEisY+kC0=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>7kpn8xKph3S0XdQq06903crgoDErpyT1CiN7lareqDXmpehFx4WYkuNcWd17xjF5C5XzDDJJ6a2fyKVh+C/dQYFw3BNnBqdHv/E2dUegegWmVWkhdzZaWyIfz9NuACdEYOH9YBJ+cWHcwUrJP2qdDOqn55MF7jcysWoHrLGiook=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="e6d0ee678009d62226a24e049e6a4cbd578019e4a33db13ade15dff03f3a06ea" Description="" Url=""><as:assemblyIdentity name="DigitalClock.exe" version="1.0.0.4" publicKeyToken="ba1cb772972302c5" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=DESKTOP-OVG58U9\momoh</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>5U2cKWouldZFSlcr3ZCjJz9/wm3K3djwJF3IO0/bUUA=</DigestValue></Reference></SignedInfo><SignatureValue>aIrEnz2Q2KrAbGnZLjqcs90eoMF6cBaFu/xwiN52mhZ+b0NO7KIkrfoI42MwUiJBTnIQPcU030oLLq4TYCkCEab2TqK3dsmJ6D1pZvj8nf7dOVf73sQf3zUbBIRJSAHnt8f2PuhzHoyVYFoPxjvlsU7joRGIArmD1k4Y7k9wZsY=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>7kpn8xKph3S0XdQq06903crgoDErpyT1CiN7lareqDXmpehFx4WYkuNcWd17xjF5C5XzDDJJ6a2fyKVh+C/dQYFw3BNnBqdHv/E2dUegegWmVWkhdzZaWyIfz9NuACdEYOH9YBJ+cWHcwUrJP2qdDOqn55MF7jcysWoHrLGiook=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIB7TCCAVagAwIBAgIQXEmOkcKcYKtOB7Val6V7EzANBgkqhkiG9w0BAQsFADA1MTMwMQYDVQQDHioARABFAFMASwBUAE8AUAAtAE8AVgBHADUAOABVADkAXABtAG8AbQBvAGgwHhcNMjUwODA0MTg0OTU3WhcNMjYwODA1MDA0OTU3WjA1MTMwMQYDVQQDHioARABFAFMASwBUAE8AUAAtAE8AVgBHADUAOABVADkAXABtAG8AbQBvAGgwgZ8wDQYJKoZIhvcNAQEBBQADgY0AMIGJAoGBAO5KZ/MSqYd0tF3UKtOvdN3K4KAxK6ck9Qoje5Wq3qg15qXoRceFmJLjXFnde8YxeQuV8wwySemtn8ilYfgv3UGBcNwTZwanR7/xNnVHoHoFplVpIXc2WlsiH8/TbgAnRGDh/WASfnFh3MFKyT9qnQzqp+eTBe43MrFqB6yxoqKJAgMBAAEwDQYJKoZIhvcNAQELBQADgYEAhPNhhAylLAExtLUBzp8FfYnBRSXUGSdBuLAlvL1g6Nrjo7huLzJEmjHor9d9wDNxE1BYBiNmceBAtF5GNk+Lh0pcq8tZcJ7KnQVNQuW1oTaRt5cVGTkHth0G+5ojLSLLw44OQ8xikceQIiB6ovtpUk/7vA7fiJel31EJkokTCMY=</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>
